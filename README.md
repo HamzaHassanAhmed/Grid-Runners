@@ -2,7 +2,6 @@
 
 A turn-based board game for four players, written in C++ with CMUgraphics as a university Object-Oriented Programming team project. Build a board in Design Mode, then race to cell 99 in Play Mode.
 
-A board in Design Mode, with elevators and program cards
 
 ## Features
 
